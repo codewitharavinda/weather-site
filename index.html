@@ -11,6 +11,9 @@
 </head>
 
 <body>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="assets/videoplayback (1).webm" type="video/webm">
+    </video>
     <main class="main-container">
 
         <header class="input-container">
@@ -21,13 +24,13 @@
                 </span>
             </button>
         </header>
-        <section class="weather-info" style="display: none;">
+        <section class="weather-info">
             <div class="location-date-container">
                 <div class="location">
                     <span class="material-symbols-outlined">
                         location_on
                     </span>
-                    <h4 class="country-txt">Jakarta</h4>
+                    <h4 class="country-txt"></h4>
                 </div>
                 <h5 class="current-date-txt regular-txt">Wed, 07 Agu</h5>
             </div>
@@ -85,8 +88,8 @@
 
         </section>
 
-        <section class="search-city section-message">
-            <img  src="assets/message/search-city.png">
+        <section class="search-city section-message" style="display: none;">
+            <img src="assets/message/search-city.png">
             <div>
                 <h1>Search City</h1>
                 <h4 class="regular-txt">
